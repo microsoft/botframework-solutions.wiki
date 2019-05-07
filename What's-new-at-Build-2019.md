@@ -1,7 +1,7 @@
 
 ## Compose your Conversational Experiences through re-usable and custom Skills.
 
-[<img src="/docs/media/skill-icon.png" width="1250"> **Skill**](/docs/readme.md)
+[<img src="https://raw.githubusercontent.com/microsoft/AI/master/docs/media/skill-icon.png" width="1250">**Skill**](/docs/readme.md)
 
 Developers can compose conversational experiences by stitching together re-usable conversational capabilities, known as Skills. Within an Enterprise, this could be creating one parent bot bringing together multiple sub-bots owned by different teams, or more broadly leveraging common capabilities provided by other developers. 
 
@@ -12,7 +12,7 @@ This release includes a preview of Calendar, Email and Task productivity skills,
 
 ## Bot Framework Solutions
 
-[<img src="/docs/media/va-icon.png" width="1250"> **Skill**](/docs/readme.md)
+[<img src="https://raw.githubusercontent.com/microsoft/AI/master/docs/media/va-icon.png" width="1250"> **Virtual Assistant**](/docs/readme.md)
 
 Our approach to ensuring customers and partners can quickly build high-quality conversational experiences based on the Bot Framework continues to evolve. Our Enterprise Template, released last year, brought together the required capabilities to provide a solid foundation of the best practices and services needed to create a high-quality conversational experience. This reduces customer effort by allowing them to focus on their own experience.
 
