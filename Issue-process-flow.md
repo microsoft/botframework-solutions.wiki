@@ -1,7 +1,7 @@
 |Label|Description|
 |-|-|
 |![label: Type: Suggestion][~suggestion]| This issue has been suggested but not reviewed|
-|![label: Help Wanted][~help_wanted]| This is a valid issue but we can|
+|![label: Help Wanted][~help_wanted]| This is a valid issue and we are asking for community contributors to help|
 |![label: Status: Backlog][~backlog]| We've added this to our product backlog|
 |![label: Status: Blocked][~blocked]| This issue has a dependency that blocks further progress|
 |![label: Status: Committed][~committed]| This issue has been committed for our next release|
